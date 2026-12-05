@@ -131,7 +131,7 @@ void GameDisplay() {
     DrawLine(550, 50, 550, 480, 10, colors[MISTY_ROSE]);
 
     // Three red circles in a row (like traffic lights or lives)
-    DrawCircle(50, 670, 10, colors[RED]);
+    DrawCircle(50, 670, 10, colors[BLUE]);
     DrawCircle(70, 670, 10, colors[RED]);
     DrawCircle(90, 670, 10, colors[RED]);
 
